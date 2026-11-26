@@ -1,0 +1,67 @@
+body {
+    text-align: center;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #090e1a, #312e81);
+    color: #e0e7ff;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(10, 50px);
+    width: 500px;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #a5b4fc;
+    background: #eef2ff;
+    color: #1e1b4b;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.snake {
+    background: #f9a8d4;
+}
+
+.ladder {
+    background: #67e8f9;
+}
+
+.players {
+    font-size: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 560px) {
+    #board {
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+        width: min(500px, calc(100vw - 20px));
+    }
+
+    .cell {
+        width: auto;
+        height: min(50px, calc((100vw - 20px) / 10));
+        font-size: clamp(9px, 2.5vw, 13px);
+    }
+
+    .players {
+        font-size: clamp(8px, 2vw, 12px);
+    }
+}
+
