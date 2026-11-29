@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
     margin: 0;
     background:
@@ -40,3 +41,47 @@ body {
     background: linear-gradient(135deg, #fff, #c4b5fd);
     border-radius: 50%;
 }
+=======
+body {
+    margin: 0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.18), transparent 22rem),
+        radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.22), transparent 24rem),
+        #090e1a;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle1 {
+    width: 92px;
+    height: 92px;
+    background: linear-gradient(135deg, #22d3ee, #818cf8);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.42);
+}
+
+.circle2 {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, #a78bfa, #f472b6);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle3 {
+    width: 34px;
+    height: 34px;
+    background: linear-gradient(135deg, #fff, #c4b5fd);
+    border-radius: 50%;
+}
+>>>>>>> 785b2104f4349d3f1ff0fb7d6d8f2ecc080268b2
